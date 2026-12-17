@@ -14266,7 +14266,7 @@ cc_prebuilt_binary {
                 "android.hardware.vibrator-V1-ndk",
                 "vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk_platform",
                 "libcutils",
-                "libutils",
+                "libutils-v32",
                 "libbase",
                 "libsoc_helper",
                 "liblog",
